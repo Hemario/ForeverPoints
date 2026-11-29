@@ -5,6 +5,7 @@ Notification is shown:
 - after leaving combat
 - after gaining a level up
 - after earning an achievement
+- after changing specialization
 - loading into the game
 but NEVER during combat
 
