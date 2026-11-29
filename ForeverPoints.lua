@@ -77,9 +77,14 @@ frame:RegisterEvent("PLAYER_REGEN_ENABLED")   -- fires when you leave combat
 frame:RegisterEvent("PLAYER_ENTERING_WORLD") -- after loading screen
 frame:RegisterEvent("PLAYER_LEVEL_UP")   -- fires when you level up
 frame:RegisterEvent("ACHIEVEMENT_EARNED")   -- fires when achievement is earned and possible a legacy point becomes available
+frame:RegisterEvent("PLAYER_SPECIALIZATION_CHANGED") -- fires when spec changed
 frame:RegisterEvent("ADDON_LOADED")
 frame:SetScript("OnEvent", function(self, event, arg1, ...)
 	if event == "PLAYER_REGEN_ENABLED" or event == "PLAYER_LEVEL_UP" or event == "ACHIEVEMENT_EARNED" then
+		ScheduleCheck()
+	end
+	
+	if event == "PLAYER_SPECIALIZATION_CHANGED" and arg1 == "player" then
 		ScheduleCheck()
 	end
 	
