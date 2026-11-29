@@ -10,3 +10,5 @@ Notification is shown:
 but NEVER during combat
 
 <img width="335" height="29" alt="image" src="https://github.com/user-attachments/assets/2697bd5f-bdee-4ea2-af5e-891589d5ad20" />
+
+https://www.curseforge.com/wow/addons/foreverpoints
